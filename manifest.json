@@ -1,0 +1,206 @@
+{
+  "version": "0.3.0-alpha.4",
+  "templates": {
+    "agent": {
+      "files": [
+        {
+          "path": "AGENTS.md.tmpl",
+          "sha256": "e6b4d4839d04b7ab8579ea365369f6c59ea70a85e5cb6ee9acd0045c1a0ab1e5",
+          "size": 1658
+        },
+        {
+          "path": "stack-dart.md",
+          "sha256": "c7520e503af7fb1bfe2c68ea3b319e1846db3d9b929fd1f6f96347f644df85a0",
+          "size": 351
+        },
+        {
+          "path": "stack-flutter.md",
+          "sha256": "1fd2309024e9a3ab923eeaee6ee2756f15b506e36822a37227219caffdace81b",
+          "size": 353
+        },
+        {
+          "path": "stack-next.md",
+          "sha256": "148ad3f92cd8f40770e56a2b5cdf07600baa764d00ed79823d81416becd46548",
+          "size": 435
+        }
+      ]
+    },
+    "dart": {
+      "files": [
+        {
+          "path": "README.md.tmpl",
+          "sha256": "8eb0545c228b27e21cb2a3a3db24a01ecf884bdb017dc2866585777a814a85c5",
+          "size": 1019
+        },
+        {
+          "path": "analysis_options.yaml",
+          "sha256": "69d5fc7c4dc082613882215d52d18b02b1688b833d674ce9b281f45821626b7d",
+          "size": 40
+        },
+        {
+          "path": "bin/main.dart.tmpl",
+          "sha256": "b4c0418fbd09529a721440665ee40fd0267735eabd601ef92c066047617f9416",
+          "size": 151
+        },
+        {
+          "path": "dot_gitignore",
+          "sha256": "8dbd03fc804fc53de1927cb6853eea3a622ba7b3cbaeb71bbebdc650296c6545",
+          "size": 42
+        },
+        {
+          "path": "lib/app.dart",
+          "sha256": "4498d656d6bf0dff249f85cf852150af48958142024618e517f1c1b1ce952f29",
+          "size": 2831
+        },
+        {
+          "path": "lib/orvano_options.dart.tmpl",
+          "sha256": "4f3e0b7da41677986a417c7e4468dd192caf60ac9b458e3013fe6df4841ddfe9",
+          "size": 307
+        },
+        {
+          "path": "pubspec.yaml.tmpl",
+          "sha256": "2383caa7f237a0f1d614ffa0069481e9540dacb148e31724abec600d18ead55a",
+          "size": 223
+        },
+        {
+          "path": "template.json",
+          "sha256": "4d86404bb73d48b5cb7cac84459ba8bf856172f5e10ef92a4d1ff1f5fc3a7ce9",
+          "size": 190
+        },
+        {
+          "path": "test/app_test.dart.tmpl",
+          "sha256": "63b2a63eba0e917f16f4d4a1e31cd9a6f627f62410fc2fcc8aef71cb1725015c",
+          "size": 625
+        }
+      ]
+    },
+    "flutter": {
+      "files": [
+        {
+          "path": "README.md.tmpl",
+          "sha256": "c9afa1ff7f1508adf6d274e2550c8d22aa8fbaa35182d48bce9fe9c854c9b538",
+          "size": 1585
+        },
+        {
+          "path": "analysis_options.yaml",
+          "sha256": "872d8b3d2403144614257402ab556348adcd20532e8f57709d29d94dad0e3ea9",
+          "size": 111
+        },
+        {
+          "path": "dot_gitignore",
+          "sha256": "546f0126ae4ab1e21d7abeb0a647fc4907211712f9a73dc4aa17c2e434f1d440",
+          "size": 102
+        },
+        {
+          "path": "lib/endpoint.dart",
+          "sha256": "bca5b48600da37c16945d58d04d06d4add19d1f117c688bdd27c4008d2ab22b2",
+          "size": 548
+        },
+        {
+          "path": "lib/home_screen.dart",
+          "sha256": "6514fe120fb7eb01c6b45e15a463035c599cbce011e5a4057bafc45f70676d90",
+          "size": 1079
+        },
+        {
+          "path": "lib/main.dart",
+          "sha256": "8ccfe1ab3c1b7699d701e1a9b5756252ec45cbbfe9b2d5dba7a74d4c531b06e4",
+          "size": 1221
+        },
+        {
+          "path": "lib/orvano_options.dart.tmpl",
+          "sha256": "ccdd14b32702aab17682eb12fda52ce71ccb03c749a4106879bb8dbda5ba13c3",
+          "size": 271
+        },
+        {
+          "path": "lib/sign_in_screen.dart",
+          "sha256": "29443ad755801ba61edbabf14af4d71089ace8f2f18986b13a3651bcad0bb983",
+          "size": 3540
+        },
+        {
+          "path": "pubspec.yaml.tmpl",
+          "sha256": "efe18baf0977d4d8be5bed5395b6cf1259b4b2b941b0309bb360912b3be4a51a",
+          "size": 338
+        },
+        {
+          "path": "template.json",
+          "sha256": "61a3e54c5666698559b3f06b0f700e7171e458e1b1215eb15f9c15149c2eda32",
+          "size": 181
+        },
+        {
+          "path": "test/widget_test.dart.tmpl",
+          "sha256": "4f8f7f844f73f21a0bb0269ba5c354581098042adf726fc57a331e64e253dbed",
+          "size": 1036
+        }
+      ]
+    },
+    "next": {
+      "files": [
+        {
+          "path": "README.md.tmpl",
+          "sha256": "cd1929975d8262f0898bb1e67f47cc527c647e1425c2d30308940f69bf9351f0",
+          "size": 1177
+        },
+        {
+          "path": "app/layout.tsx",
+          "sha256": "5da122d5fcfa7e8bb12c49bccd1e1c9ad82b33a0a3f9e63376fcfa3601a90d38",
+          "size": 566
+        },
+        {
+          "path": "app/page.tsx",
+          "sha256": "2bf61077f55bbed5a5810580708f83c81497e8556b3bbbd0a511531cd6964f94",
+          "size": 726
+        },
+        {
+          "path": "app/sign-in/actions.ts",
+          "sha256": "1ed8e67f5bff95cd4b047105e232c11eb18a38fef5ca054f2f0fd2f7776f9802",
+          "size": 1380
+        },
+        {
+          "path": "app/sign-in/form.tsx",
+          "sha256": "79bffeaa15f7671d167bf2ff070b42e3a49aaada23b73c9af1ef1f2b23262203",
+          "size": 1148
+        },
+        {
+          "path": "app/sign-in/page.tsx",
+          "sha256": "028dbba3c9775e7abb16f028e0e96da820958f5ffa12055bcec4cfbb01ef734b",
+          "size": 465
+        },
+        {
+          "path": "dot_env.local.tmpl",
+          "sha256": "5496ee81c62444204ab07cd9ff7f7b002628c0067aa51ce244429370e9b9c03c",
+          "size": 174
+        },
+        {
+          "path": "dot_gitignore",
+          "sha256": "9856281fa54f28a5571d63d4876fafdc1acd9aa5f99a5376b5deee88956a4c4a",
+          "size": 86
+        },
+        {
+          "path": "next.config.ts",
+          "sha256": "08657abd048e08a6bb3f44f725df083d03e14e0baf91ccf4f85e88d5f96918d0",
+          "size": 96
+        },
+        {
+          "path": "package.json.tmpl",
+          "sha256": "cf30ec557ffeda99ce8c11fffed247a18cd6c12ac4646dc8c50ac13aca37727f",
+          "size": 434
+        },
+        {
+          "path": "proxy.ts",
+          "sha256": "46b364dfd5ced5977c81cfaf827fb70751ad6ea9d26775bdc6314e16ebc2ebed",
+          "size": 470
+        },
+        {
+          "path": "template.json",
+          "sha256": "46691ef7c9d5a1f080a8b9be32ea668feb8569e5303deedf4d8266d2686ae6c5",
+          "size": 205
+        },
+        {
+          "path": "tsconfig.json",
+          "sha256": "c756e9f25d233cdc97ba6300a2308643398d287787090c75203cc2fea29e94ed",
+          "size": 621
+        }
+      ]
+    }
+  }
+}
