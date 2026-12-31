@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0-beta.1",
+  "version": "0.3.0-beta.2",
   "templates": {
     "agent": {
       "files": [
         {
           "path": "AGENTS.md.tmpl",
-          "sha256": "e6b4d4839d04b7ab8579ea365369f6c59ea70a85e5cb6ee9acd0045c1a0ab1e5",
-          "size": 1658
+          "sha256": "5b27334cb8d222b65a5f24b23599833235d83f7fb0ff1b8f484804a83c5d6337",
+          "size": 1771
         },
         {
           "path": "stack-dart.md",
