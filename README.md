@@ -1,8 +1,8 @@
 # Orvano templates
 
-The starter apps `orvano init --template <name>` writes, exactly as the Orvano CLI 0.3.0-beta.2 embeds them. Each
-release of the CLI publishes this repository again and tags it with its version, so `v0.3.0-beta.2` here is what
-`orvano` 0.3.0-beta.2 writes.
+The starter apps `orvano init --template <name>` writes, exactly as the Orvano CLI 0.3.0-beta.3 embeds them. Each
+release of the CLI publishes this repository again and tags it with its version, so `v0.3.0-beta.3` here is what
+`orvano` 0.3.0-beta.3 writes.
 
 | Folder | What it is |
 | --- | --- |
